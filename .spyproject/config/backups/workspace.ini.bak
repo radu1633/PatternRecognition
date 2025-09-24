@@ -1,0 +1,12 @@
+[workspace]
+restore_data_on_startup = True
+save_data_on_exit = True
+save_history = True
+save_non_project_files = False
+project_type = 'empty-project-type'
+recent_files = ['..\\image processing ex\\averagingBlur.py', '..\\image processing ex\\colorSpace.py', '..\\image processing ex\\Conturare.py', '..\\image processing ex\\Histograma color.py', '..\\image processing ex\\Elipse.py', '..\\image processing ex\\Feature Matching.py', '..\\image processing ex\\denoise.py', '..\\image processing ex\\Dilatare + Eroziune.py', '..\\image processing ex\\BITWISE.py', '..\\image processing ex\\SIFT.py', '..\\image processing ex\\Camera Web.py']
+
+[main]
+version = 0.2.0
+recent_files = []
+
